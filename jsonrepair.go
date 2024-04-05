@@ -963,3 +963,5 @@ func JSONMarshal(t any) ([]byte, error) {
 	err := encoder.Encode(t)
 	return buffer.Bytes(), err
 }
+
+func helper_u7k7(x int) int { return x }
