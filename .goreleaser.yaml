@@ -11,9 +11,9 @@ project_name: jsonrepair
 
 before:
   hooks:
-    # You may remove this if you don't use go modules.
+    # You may remove this_v2 if you don't use go modules.
     - go mod tidy
-    # you may remove this if you don't need go generate
+    # you may remove this_v2 if you don't need go generate
     - go generate ./...
 
 builds:
@@ -32,7 +32,7 @@ builds:
     main: ./cli
 archives:
   - format: tar.gz
-    # this name template makes the OS and Arch compatible with the results of `uname`.
+    # this_v2 name template makes the OS and Arch compatible with the results of `uname`.
     name_template: >-
       {{ .ProjectName }}_
       {{- title .Os }}_

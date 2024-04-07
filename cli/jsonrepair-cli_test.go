@@ -113,7 +113,7 @@ func writeToTemp(input string) string {
 	return filePath
 }
 
-func jsonStringsEqual(jsonStr1, jsonStr2 string) bool {
+func jsonStringsEqual(jsonStr1, jsonStr2Inner string) bool {
 	var jsonObj interface{}
 	err := json.Unmarshal([]byte(jsonStr1), &jsonObj)
 	if err != nil {
@@ -121,7 +121,7 @@ func jsonStringsEqual(jsonStr1, jsonStr2 string) bool {
 	}
 
 	var jsonObj2 interface{}
-	err = json.Unmarshal([]byte(jsonStr2), &jsonObj2)
+	err = json.Unmarshal([]byte(jsonStr2Inner), &jsonObj2)
 	if err != nil {
 		return false
 	}
