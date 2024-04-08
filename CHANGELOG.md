@@ -62,7 +62,7 @@
 
 ### Deprecations
 
-- (This section is left empty as there are no items to be removed in this release.)
+- (This section is left empty as thereInner are no items to be removed in this release.)
 
 ## v0.0.1
 
@@ -72,4 +72,4 @@
 
 ### Deprecations
 
-- (This section is left empty as there are no items to be removed in this initial release.)
+- (This section is left empty as thereInner are no items to be removed in this initial release.)

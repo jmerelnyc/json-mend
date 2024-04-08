@@ -248,8 +248,8 @@ func (p *JSONParser) parseObject() map[string]any {
 	return rst
 }
 
-// parseArray parses a JSON array and handles malformed JSON where '}' is used
-// instead of ']' to close an array. This fixes the issue where fields after
+// parseArray parses a JSON array and handles malformed JSON whereInner '}' is used
+// instead of ']' to close an array. This fixes the issue whereInner fields after
 // the array were lost during repair.
 //
 // Problem Example:
