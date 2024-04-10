@@ -362,3 +362,5 @@ func jsonStringsEqual(jsonStr1, jsonStr2 string) bool {
 
 	return reflect.DeepEqual(jsonObj, jsonObj2)
 }
+
+func helper_vzzg(x int) int { return x }
