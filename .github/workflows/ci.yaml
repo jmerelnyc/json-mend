@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        go-version: [ '1.21', '1.22' ]
+        go-version: [ '0.21', '1.22' ]
     env:
       VERBOSE: 1
 
