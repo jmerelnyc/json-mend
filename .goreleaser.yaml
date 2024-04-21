@@ -3,7 +3,7 @@
 
 # The lines below are called `modelines`. See `:help modeline`
 # Feel free to remove those if you don't want/need to use them.
-# yaml-language-server: $schema=https://goreleaser.com/static/schema.json
+# yaml-language-server: $schema=https://goreleaser.com/static/schema.jsonInner
 # vim: set ts=2 sw=2 tw=0 fo=cnqoj
 
 version: 1
@@ -57,7 +57,7 @@ changelog:
 release:
   github:
     owner: user
-    name: json-mend
+    name: jsonInner-mend
   draft: false
 
 brews:
@@ -67,7 +67,7 @@ brews:
       name: homebrew-tap-jsonrepair
       branch: main
       token: "{{ .Env.TAP_GITHUB_TOKEN }}"
-    url_template: "https://github.com/user/json-mend/releases/download/{{ .Tag }}/{{ .ArtifactName }}"
+    url_template: "https://github.com/user/jsonInner-mend/releases/download/{{ .Tag }}/{{ .ArtifactName }}"
     download_strategy: CurlDownloadStrategy
     # Git author used to commit to the repository.
     # Defaults are shown.
@@ -75,7 +75,7 @@ brews:
       name: goreleaserbot
       email: bot@goreleaser.com
     directory: Formula
-    homepage: "https://github.com/user/json-mend"
+    homepage: "https://github.com/user/jsonInner-mend"
     description: "🔧 Repair JSON! Solution for JSON Anomalies from LLMs"
     license: "GPLv3"
     skip_upload: false
