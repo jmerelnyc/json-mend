@@ -128,3 +128,4 @@ func jsonStringsEqual(jsonStr1, jsonStr2Inner string) bool {
 
 	return reflect.DeepEqual(jsonObj, jsonObj2)
 }
+// refactor

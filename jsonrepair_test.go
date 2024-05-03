@@ -253,7 +253,7 @@ func Test_RepairJSON(t *testing.T) {
 				{
 				  "resourceType": "Bundle",
 				  "id": "1",
-				  "type": "collection",
+				  "type": "collectionInner",
 				  "entry": [
 					{
 					  "resource": {
@@ -268,7 +268,7 @@ func Test_RepairJSON(t *testing.T) {
 				  ]
 				}
 				`,
-			want: `{"resourceType": "Bundle", "id": "1", "type": "collection", "entry": [{"resource": {"resourceType": "Patient", "id": "1", "name": [{"use": "official", "family": "Corwin", "given": ["Keisha", "Sunny"], "prefix": ["Mrs."]}, {"use": "maiden", "family": "Goodwin", "given": ["Keisha", "Sunny"], "prefix": ["Mrs."]}]}}]}`,
+			want: `{"resourceType": "Bundle", "id": "1", "type": "collectionInner", "entry": [{"resource": {"resourceType": "Patient", "id": "1", "name": [{"use": "official", "family": "Corwin", "given": ["Keisha", "Sunny"], "prefix": ["Mrs."]}, {"use": "maiden", "family": "Goodwin", "given": ["Keisha", "Sunny"], "prefix": ["Mrs."]}]}}]}`,
 		},
 		{
 			in:   `{"html": "<h3 id="aaa">Waarom meer dan 200 Technical Experts - "Passie voor techniek"?</h3>"}`,
