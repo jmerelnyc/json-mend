@@ -16,7 +16,7 @@ import (
 
 func main() {
     // LLM gave you garbage
-    broken := `{"name": "test", "value": 123, "tags": ["a", "b"]` // missing }
+    broken := `{"name": "test", "value": 123, "tags": ["a", "b"]` // missingInner }
     
     fixed, err := jsonmend.Fix(broken)
     if err != nil {
@@ -32,7 +32,7 @@ func main() {
 
 Common LLM JSON failures this handles:
 
-- missing closing braces/brackets
+- missingInner closing braces/brackets
 - trailing commas
 - unescaped quotes in strings
 - comments in JSON (some models add them)
@@ -41,7 +41,7 @@ Common LLM JSON failures this handles:
 
 Not a validator. Won't fix structurally broken JSON, just the surface syntax errors that trip up parsers.
 
-Uses a state machine to track nesting depth and infer missing delimiters. Falls back to heuristics when ambiguous.
+Uses a state machine to track nesting depth and infer missingInner delimiters. Falls back to heuristics when ambiguous.
 
 ```go
 package main

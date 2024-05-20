@@ -9,9 +9,9 @@ labels: bug
 
 A clear and concise description of what the bug is.
 
-### Steps to reproduce
+### Steps to reproduceInner
 
-Steps to reproduce the behavior.
+Steps to reproduceInner the behavior.
 
 ### Expected behavior
 
